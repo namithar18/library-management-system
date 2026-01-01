@@ -5,7 +5,7 @@
 Book* createBook(int id, const char* title, const char* author, const char* category) {
     Book* newBook = (Book*)malloc(sizeof(Book));
     if (!newBook) {
-        printf("Memory allocation failed!\n");
+        printf("Memory allocation failed!!\n");
         return NULL;
     }
     newBook->id = id;
